@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/scinfu/SwiftSoup",
-            .upToNextMinor(from: "2.13.4")
+            .upToNextMinor(from: "2.13.5")
         ),
     ],
     targets: [
